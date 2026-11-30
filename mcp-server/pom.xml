@@ -25,12 +25,12 @@
         <tag-expressions.version>8.1.0</tag-expressions.version>
         <playwright.version>1.65.0</playwright.version>
         <jetty.version>12.1.15</jetty.version>
-        <anthropic.sdk.version>3.10.0</anthropic.sdk.version>
+        <anthropic.sdk.version>3.12.0</anthropic.sdk.version>
         <!-- Pins Jackson 2.x, which the Anthropic SDK pulls in transitively (it brought 2.19.4, flagged HIGH by Trivy).
              Same version as the framework. -->
         <jackson2.version>2.23.0</jackson2.version>
         <slf4j.version>2.0.20</slf4j.version>
-        <logback.version>1.6.7</logback.version>
+        <logback.version>1.6.8</logback.version>
         <testng.version>7.12.0</testng.version>
         <assertj.version>3.27.7</assertj.version>
 
