@@ -24,7 +24,7 @@
         <cucumber-expressions.version>18.1.0</cucumber-expressions.version>
         <tag-expressions.version>8.1.0</tag-expressions.version>
         <playwright.version>1.65.0</playwright.version>
-        <jetty.version>12.1.15</jetty.version>
+        <jetty.version>12.1.16</jetty.version>
         <anthropic.sdk.version>3.10.0</anthropic.sdk.version>
         <!-- Pins Jackson 2.x, which the Anthropic SDK pulls in transitively (it brought 2.19.4, flagged HIGH by Trivy).
              Same version as the framework. -->
