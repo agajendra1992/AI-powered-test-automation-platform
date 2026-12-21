@@ -18,7 +18,7 @@
         <java.version>21</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <mcp.sdk.version>2.2.0</mcp.sdk.version>
+        <mcp.sdk.version>2.2.1</mcp.sdk.version>
         <!-- Must match the Cucumber 7.34.9 BOM used by the framework -->
         <gherkin.version>36.1.0</gherkin.version>
         <cucumber-expressions.version>18.1.0</cucumber-expressions.version>
